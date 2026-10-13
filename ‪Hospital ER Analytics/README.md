@@ -1,5 +1,5 @@
 # 🏥 Turning Hospital ER Data into Actionable Insights with Power BI
-I recently completed a Hospital Emergency Room Analytics Dashboard in Power BI, transforming patient-level ER data into an interactive reporting solution focused on patient volume, operational efficiency, admissions, referrals, demographics, and patient experience.
+This project aims at transforming patient-level ER data into an interactive reporting solution focused on patient volume, operational efficiency, admissions, referrals, demographics, and patient experience.
 
 # 🎯 Why this dashboard matters?
 The objective was to answer questions:
