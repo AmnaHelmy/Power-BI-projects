@@ -23,9 +23,9 @@ Key measures were developed for:
 •	Admission and wait-time performance analysis
 
 # 📊 📈 Dashboard includes four main analytical perspectives:
-1️⃣ Monthly View Provides a focused view of ER activity by month, including patient volume, average wait time, satisfaction, referrals, admission status, age, gender, race, department referrals, and day/hour patterns. 
-2️⃣ Consolidated View Provides an overall view across the selected period with interactive date filtering. 
-3️⃣ Patient Details Allows users to drill into individual patient records and examine demographic, admission, wait-time, referral, and status information. 
+1️⃣ Monthly View Provides a focused view of ER activity by month, including patient volume, average wait time, satisfaction, referrals, admission status, age, gender, race, department referrals, and day/hour patterns.  
+2️⃣ Consolidated View Provides an overall view across the selected period with interactive date filtering.  
+3️⃣ Patient Details Allows users to drill into individual patient records and examine demographic, admission, wait-time, referral, and status information.  
 4️⃣ Key Takeaways Designed to translate the analysis into management-level insights and actionable observations.
 
 ![Hospital ER Analysis](Hospital_ER_Analysis_1.jpg)
