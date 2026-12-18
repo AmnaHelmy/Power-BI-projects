@@ -1,5 +1,5 @@
 # 🚗 Turning Car Sales Data into Business Insights with Power BI
-This project aims at transforming raw vehicle sales data into an interactive dashboard that answers practical business questions:
+This project aims at transforming raw vehicle sales data into an interactive dashboard that answers practical business questions:  
 💡How much are we selling? How many vehicles are we selling?  
 💡What is the average selling price?  
 💡How are sales changing over time?  
@@ -39,6 +39,7 @@ The overview dashboard highlights:
 💵 YTD Average Vehicle Price: $28.0K  
 📅 MTD Total Sales: $54.28M  
 📈 MTD Cars Sold: 1.92K  
+
 The dashboard also reveals several interesting business patterns:  
 🔹 Sales performance is highly dynamic throughout the year, with several strong weekly peaks reaching approximately $15M in weekly sales.  
 🔹 Chevrolet is one of the strongest contributors, generating approximately $27.1M in YTD sales from 1,043 vehicles.  
