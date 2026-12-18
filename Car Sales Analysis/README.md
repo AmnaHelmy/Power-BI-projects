@@ -9,14 +9,14 @@ This project aims at transforming raw vehicle sales data into an interactive das
 
 ## 🛠️ Tools & Skills Used
 
-1️⃣ Data Modeling  
+### 1️⃣ Data Modeling  
 •	Built a dedicated Calendar/Date table  
 •	Created a relationship between the Calendar table and Fact table using Date  
 •	Structured the model to support time-based analysis such as MTD, YTD, PYTD and YoY  
 •	Organized the data to make the dashboard responsive to filters and slicers  
 
-2️⃣ DAX Measures & KPI Calculations  
-I created measures to calculate and compare:  
+### 2️⃣ DAX Measures & KPI Calculations  
+The following measures were created to calculate and compare:  
 •	YTD Total Sales  
 •	YTD Cars Sold  
 •	YTD Average Price  
