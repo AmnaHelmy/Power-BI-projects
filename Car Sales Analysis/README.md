@@ -4,26 +4,26 @@ How much are we selling? How many vehicles are we selling? What is the average s
 
 ## 🛠️ Tools & Skills Used
 
-1️⃣ Data Modeling
-•	Built a dedicated Calendar/Date table
-•	Created a relationship between the Calendar table and Fact table using Date
-•	Structured the model to support time-based analysis such as MTD, YTD, PYTD and YoY
-•	Organized the data to make the dashboard responsive to filters and slicers
+1️⃣ Data Modeling 
+•	Built a dedicated Calendar/Date table 
+•	Created a relationship between the Calendar table and Fact table using Date 
+•	Structured the model to support time-based analysis such as MTD, YTD, PYTD and YoY 
+•	Organized the data to make the dashboard responsive to filters and slicers 
 
-2️⃣ DAX Measures & KPI Calculations
-I created measures to calculate and compare:
-•	YTD Total Sales
-•	YTD Cars Sold
-•	YTD Average Price
-•	MTD Total Sales
-•	MTD Cars Sold
-•	MTD Average Price
-•	PYTD Sales / Cars Sold / Average Price
-•	Sales Difference
-•	Average Price Difference
-•	YoY Sales Growth
-•	YoY Cars Sold Growth
-•	YoY Average Price Growth
+2️⃣ DAX Measures & KPI Calculations 
+I created measures to calculate and compare: 
+•	YTD Total Sales 
+•	YTD Cars Sold 
+•	YTD Average Price 
+•	MTD Total Sales 
+•	MTD Cars Sold 
+•	MTD Average Price 
+•	PYTD Sales / Cars Sold / Average Price 
+•	Sales Difference 
+•	Average Price Difference 
+•	YoY Sales Growth 
+•	YoY Cars Sold Growth 
+•	YoY Average Price Growth 
 
 This allowed the dashboard to show current performance and growth and variance against previous periods.
 
