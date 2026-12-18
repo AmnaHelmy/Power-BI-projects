@@ -9,6 +9,9 @@ This project aims at transforming raw vehicle sales data into an interactive das
 
 ## 🛠️ Tools & Skills Used
 
+![ Car Sales Analysis]( Car_Sales_DataModel.jpg)
+
+
 ### 1️⃣ Data Modeling  
 •	Built a dedicated Calendar/Date table  
 •	Created a relationship between the Calendar table and Fact table using Date  
@@ -31,6 +34,12 @@ The following measures were created to calculate and compare:
 •	YoY Average Price Growth  
 
 This allowed the dashboard to show current performance and growth and variance against previous periods.
+
+
+![ Car Sales Analysis]( Car_Sales_1.jpg)
+
+![ Car Sales Analysis]( Car_Sales_2.jpg)
+
 
 ## 📊 Key Dashboard Insights
 The overview dashboard highlights:  
